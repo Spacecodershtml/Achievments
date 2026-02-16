@@ -1,0 +1,275 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>NVIDIA | The Innovation Timeline</title>
+    <style>
+        :root {
+            --nv-green: #76B900;
+            --nv-dark: #000000;
+            --nv-card: #111111;
+            --nv-bright: #ffffff;
+            --nv-gray: #888888;
+        }
+
+        body {
+            background-color: var(--nv-dark);
+            color: white;
+            font-family: 'Helvetica Neue', Helvetica, Arial, sans-serif;
+            margin: 0;
+            overflow-x: hidden;
+        }
+
+        /* --- HERO INTRO --- */
+        .hero-section {
+            background: var(--nv-bright);
+            color: var(--nv-dark);
+            padding: 100px 10%;
+            text-align: center;
+            border-bottom: 8px solid var(--nv-green);
+        }
+
+        .hero-section h1 {
+            font-size: 3.5rem;
+            font-weight: 900;
+            margin-bottom: 20px;
+            text-transform: uppercase;
+        }
+
+        .hero-section p {
+            font-size: 1.4rem;
+            max-width: 900px;
+            margin: 0 auto;
+            line-height: 1.6;
+        }
+
+        .hero-section b { color: var(--nv-green); }
+
+        /* --- VERTICAL TIMELINE --- */
+        .timeline-wrapper {
+            position: relative;
+            max-width: 1200px;
+            margin: 100px auto;
+            padding: 40px 0;
+        }
+
+        /* Static Line - Now permanently green and visible */
+        .timeline-line {
+            position: absolute;
+            left: 50%;
+            width: 2px;
+            height: 100%;
+            background: var(--nv-green); 
+            transform: translateX(-50%);
+        }
+
+        .milestone {
+            width: 100%;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            margin-bottom: 100px;
+            /* ALL FADE AND SLIDE EFFECTS REMOVED */
+            opacity: 1 !important;
+            transform: none !important;
+            visibility: visible !important;
+        }
+
+        .milestone-box {
+            width: 45%;
+            padding: 30px;
+            background: var(--nv-card);
+            border-radius: 4px;
+            position: relative;
+            box-shadow: 0 20px 40px rgba(0,0,0,0.6);
+            border-top: 2px solid var(--nv-green);
+        }
+
+        .milestone.left .milestone-box { margin-right: 50%; }
+        .milestone.right .milestone-box { margin-left: 50%; }
+
+        .date-badge {
+            font-size: 2.5rem;
+            font-weight: 900;
+            color: var(--nv-green);
+            display: block;
+            margin-bottom: 10px;
+        }
+
+        .milestone-box h3 { font-size: 1.5rem; margin-top: 0; }
+        .milestone-box p { color: var(--nv-gray); line-height: 1.6; }
+
+        /* --- VISUAL SLIDE BAR --- */
+        .visual-carousel {
+            background: #080808;
+            padding: 80px 0;
+        }
+
+        .carousel-title {
+            text-align: center;
+            color: var(--nv-green);
+            letter-spacing: 4px;
+            font-size: 0.8rem;
+            margin-bottom: 40px;
+            text-transform: uppercase;
+        }
+
+        .scroll-container {
+            display: flex;
+            overflow-x: auto;
+            gap: 25px;
+            padding: 0 50px 50px;
+            scrollbar-width: none;
+        }
+
+        .slide-card {
+            flex: 0 0 320px;
+            background: #1a1a1a;
+            border-radius: 8px;
+            overflow: hidden;
+            border: 1px solid #333;
+            transition: transform 0.3s;
+        }
+
+        .slide-card:hover { transform: translateY(-10px); border-color: var(--nv-green); }
+
+        .slide-card img { width: 100%; height: 180px; object-fit: cover; }
+
+        .slide-info { padding: 20px; }
+        .slide-info .slide-date { color: var(--nv-green); font-weight: bold; }
+        .slide-info h4 { margin: 10px 0; }
+
+        @media (max-width: 768px) {
+            .timeline-line { left: 20px; }
+            .milestone-box { width: 85%; margin-left: 60px !important; }
+            .milestone.left .milestone-box { margin-right: 0; }
+        }
+    </style>
+</head>
+<body>
+
+    <header class="hero-section">
+        <h1>Three Decades of Power</h1>
+        <p>
+            For more than <b>30 years</b>, NVIDIA has empowered the world’s greatest minds. 
+            Today, over <b>4 million developers</b> drive innovation, while <b>40,000+ companies</b> 
+            rely on our AI. With <b>15,000 startups</b> in NVIDIA Inception, the future is being built on our technology.
+        </p>
+    </header>
+
+    <div class="timeline-wrapper">
+        <div class="timeline-line"></div>
+
+        <div class="milestone left">
+            <div class="milestone-box">
+                <span class="date-badge">1993</span>
+                <h3>NVIDIA Founded</h3>
+                <p>The journey begins with a vision to bring 3D graphics to the gaming and multimedia markets.</p>
+            </div>
+        </div>
+
+        <div class="milestone right">
+            <div class="milestone-box">
+                <span class="date-badge">1999</span>
+                <h3>The GPU is Born</h3>
+                <p>NVIDIA invents the Graphics Processing Unit (GPU), the GeForce 256, changing computing forever.</p>
+            </div>
+        </div>
+
+        <div class="milestone left">
+            <div class="milestone-box">
+                <span class="date-badge">2006</span>
+                <h3>CUDA Revolution</h3>
+                <p>NVIDIA opens up the GPU's parallel processing capabilities to science and research.</p>
+            </div>
+        </div>
+
+        <div class="milestone right">
+            <div class="milestone-box">
+                <span class="date-badge">2012</span>
+                <h3>Modern AI Sparks</h3>
+                <p>The AlexNet breakthrough uses NVIDIA GPUs to win the ImageNet competition, igniting the AI era.</p>
+            </div>
+        </div>
+
+        <div class="milestone left">
+            <div class="milestone-box">
+                <span class="date-badge">2018</span>
+                <h3>RTX Real-Time Ray Tracing</h3>
+                <p>NVIDIA RTX reinvents computer graphics, making real-time cinematic rendering possible.</p>
+            </div>
+        </div>
+
+        <div class="milestone right">
+            <div class="milestone-box">
+                <span class="date-badge">2022</span>
+                <h3>The Era of Omniverse</h3>
+                <p>Foundation of the industrial metaverse, allowing designers and robots to collaborate in 3D.</p>
+            </div>
+        </div>
+
+        <div class="milestone left">
+            <div class="milestone-box">
+                <span class="date-badge">2024</span>
+                <h3>Blackwell Architecture</h3>
+                <p>The world's most powerful chip is unveiled, designed to power the trillion-parameter AI era.</p>
+            </div>
+        </div>
+    </div>
+
+    <section class="visual-carousel">
+        <div class="carousel-title">Technological Achievements</div>
+        <div class="scroll-container">
+            
+            <div class="slide-card">
+                <img src="https://images.unsplash.com/photo-1544197150-b99a580bb7a8?q=80&w=800&auto=format&fit=crop" alt="GPU">
+                <div class="slide-info">
+                    <span class="slide-date">1999</span>
+                    <h4>GeForce 256</h4>
+                    <p>The world's first GPU.</p>
+                </div>
+            </div>
+
+            <div class="slide-card">
+                <img src="https://images.unsplash.com/photo-1518770660439-4636190af475?q=80&w=800&auto=format&fit=crop" alt="CUDA">
+                <div class="slide-info">
+                    <span class="slide-date">2006</span>
+                    <h4>CUDA Launch</h4>
+                    <p>General-purpose GPU computing.</p>
+                </div>
+            </div>
+
+            <div class="slide-card">
+                <img src="https://images.unsplash.com/photo-1677442136019-21780ecad995?q=80&w=800&auto=format&fit=crop" alt="AI">
+                <div class="slide-info">
+                    <span class="slide-date">2012</span>
+                    <h4>Deep Learning</h4>
+                    <p>Powering the first AI networks.</p>
+                </div>
+            </div>
+
+            <div class="slide-card">
+                <img src="https://images.unsplash.com/photo-1614850523296-d8c1af93d400?q=80&w=800&auto=format&fit=crop" alt="Ray Tracing">
+                <div class="slide-info">
+                    <span class="slide-date">2018</span>
+                    <h4>RTX Graphics</h4>
+                    <p>Cinematic ray tracing in games.</p>
+                </div>
+            </div>
+
+            <div class="slide-card">
+                <img src="https://images.unsplash.com/photo-1550751827-4bd374c3f58b?q=80&w=800&auto=format&fit=crop" alt="Blackwell">
+                <div class="slide-info">
+                    <span class="slide-date">2024</span>
+                    <h4>Blackwell AI</h4>
+                    <p>The new engine of AI.</p>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+</body>
+</html>
+
